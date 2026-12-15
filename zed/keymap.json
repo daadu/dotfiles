@@ -79,5 +79,27 @@
     "bindings": {
       "alt-k": "project_panel::Toggle"
     }
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "alt-p": "markdown::OpenFollowingPreview"
+    }
+  },
+  {
+    "bindings": {
+      "alt-c": "collab_panel::Toggle"
+    }
+  },
+  {
+    "bindings": {
+      "alt-f": "project_panel::Toggle"
+    }
+  },
+  {
+    "context": "GitPanel",
+      "bindings": {
+      "alt-r": "git::SelectRepo"
+    }
   }
 ]
