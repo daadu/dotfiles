@@ -38,20 +38,20 @@ link_dotfiles "$DOTFILES_DIR/zed/keymap.json" "$HOME/.config/zed/keymap.json"
 printf '\n'
 
 # kanata
-echo "--- kanata ---"
-link_dotfiles "$DOTFILES_DIR/kanata/kanata.kbd" "$HOME/.config/kanata/kanata.kbd"
-echo "--- To launch karabiner+kanata on startup: "
-echo "
-sudo mkdir -p /Library/Logs/Kanata
-
-# Karabiner VirtualHIDDevice daemon
-sudo install -o root -g wheel -m 644 "$DOTFILES_DIR/kanata/com.example.karabiner-vhiddaemon.plist" /Library/LaunchDaemons/
-sudo launchctl enable system/com.example.karabiner-vhiddaemon
-sudo launchctl bootstrap system /Library/LaunchDaemons/com.example.karabiner-vhiddaemon.plist
-
-# Kanata daemon
-sudo install -o root -g wheel -m 644 "$DOTFILES_DIR/kanata/com.example.kanata.plist" /Library/LaunchDaemons/
-sudo launchctl enable system/com.example.kanata
-sudo launchctl bootstrap system /Library/LaunchDaemons/com.example.kanata.plist
-"
-printf '\n'
+# echo "--- kanata ---"
+# link_dotfiles "$DOTFILES_DIR/kanata/kanata.kbd" "$HOME/.config/kanata/kanata.kbd"
+# echo "--- To launch karabiner+kanata on startup: "
+# echo "
+# sudo mkdir -p /Library/Logs/Kanata
+#
+# # Karabiner VirtualHIDDevice daemon
+# sudo install -o root -g wheel -m 644 "$DOTFILES_DIR/kanata/com.example.karabiner-vhiddaemon.plist" /Library/LaunchDaemons/
+# sudo launchctl enable system/com.example.karabiner-vhiddaemon
+# sudo launchctl bootstrap system /Library/LaunchDaemons/com.example.karabiner-vhiddaemon.plist
+#
+# # Kanata daemon
+# sudo install -o root -g wheel -m 644 "$DOTFILES_DIR/kanata/com.example.kanata.plist" /Library/LaunchDaemons/
+# sudo launchctl enable system/com.example.kanata
+# sudo launchctl bootstrap system /Library/LaunchDaemons/com.example.kanata.plist
+# "
+# printf '\n'
