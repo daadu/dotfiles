@@ -88,23 +88,24 @@
   {
     "context": "AcpThread",
     "bindings": {
-      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
+      "alt-up": "agent::ScrollOutputToPreviousMessage",
+      "alt-down": "agent::ScrollOutputToNextMessage",
     },
   },
   {
     "context": "AgentPanel",
     "bindings": {
-      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
-      "ctrl-down": "agent::ScrollOutputToNextMessage",
-      "ctrl-shift-down": "agent::ScrollOutputToBottom",
+      "alt-up": "agent::ScrollOutputToPreviousMessage",
+      "alt-down": "agent::ScrollOutputToNextMessage",
+      "alt-shift-down": "agent::ScrollOutputToBottom",
     },
   },
   {
     "context": "AcpThread > Editor",
     "bindings": {
-      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
-      "ctrl-down": "agent::ScrollOutputToNextMessage",
-      "ctrl-shift-down": "agent::ScrollOutputToBottom",
+      "alt-up": "agent::ScrollOutputToPreviousMessage",
+      "alt-down": "agent::ScrollOutputToNextMessage",
+      "alt-shift-down": "agent::ScrollOutputToBottom",
     },
   },
   {
