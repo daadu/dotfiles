@@ -77,35 +77,62 @@
   },
   {
     "bindings": {
-      "alt-k": "project_panel::Toggle"
-    }
+      "alt-k": "project_panel::Toggle",
+    },
+  },
+  {
+    "bindings": {
+      "alt-e": "editor::ToggleFocus",
+    },
+  },
+  {
+    "context": "AcpThread",
+    "bindings": {
+      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
+    },
+  },
+  {
+    "context": "AgentPanel",
+    "bindings": {
+      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
+      "ctrl-down": "agent::ScrollOutputToNextMessage",
+      "ctrl-shift-down": "agent::ScrollOutputToBottom",
+    },
+  },
+  {
+    "context": "AcpThread > Editor",
+    "bindings": {
+      "ctrl-up": "agent::ScrollOutputToPreviousMessage",
+      "ctrl-down": "agent::ScrollOutputToNextMessage",
+      "ctrl-shift-down": "agent::ScrollOutputToBottom",
+    },
   },
   {
     "context": "Editor",
     "bindings": {
-      "alt-p": "markdown::OpenFollowingPreview"
-    }
+      "alt-p": "markdown::OpenFollowingPreview",
+    },
   },
   {
     "bindings": {
-      "alt-c": "collab_panel::Toggle"
-    }
+      "alt-c": "collab_panel::Toggle",
+    },
   },
   {
     "bindings": {
-      "alt-f": "project_panel::Toggle"
-    }
+      "alt-f": "project_panel::Toggle",
+    },
   },
   {
     "context": "GitPanel",
-      "bindings": {
-      "alt-r": "git::SelectRepo"
-    }
+    "bindings": {
+      "alt-r": "git::SelectRepo",
+    },
   },
   {
     "context": "Editor && extension == md",
     "bindings": {
-      "alt-v": "markdown::OpenPreviewToTheSide"
-    }
-  }
+      "alt-v": "markdown::OpenPreviewToTheSide",
+    },
+  },
 ]
