@@ -101,5 +101,11 @@
       "bindings": {
       "alt-r": "git::SelectRepo"
     }
+  },
+  {
+    "context": "Editor && extension == md",
+    "bindings": {
+      "alt-v": "markdown::OpenPreviewToTheSide"
+    }
   }
 ]
