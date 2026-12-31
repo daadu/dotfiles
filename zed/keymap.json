@@ -97,6 +97,7 @@
     "bindings": {
       "alt-up": "agent::ScrollOutputToPreviousMessage",
       "alt-down": "agent::ScrollOutputToNextMessage",
+      "alt-shift-up": "agent::ScrollOutputToTop",
       "alt-shift-down": "agent::ScrollOutputToBottom",
     },
   },
@@ -105,6 +106,7 @@
     "bindings": {
       "alt-up": "agent::ScrollOutputToPreviousMessage",
       "alt-down": "agent::ScrollOutputToNextMessage",
+      "alt-shift-up": "agent::ScrollOutputToTop",
       "alt-shift-down": "agent::ScrollOutputToBottom",
     },
   },
