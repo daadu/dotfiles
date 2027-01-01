@@ -21,6 +21,10 @@
     "command": "rightPanel.toggle"
   },
   {
+    "key": "shift+escape",
+    "command": "rightPanel.toggleMaximized"
+  },
+  {
     "key": "alt+t",
     "command": "rightPanel.new",
     "when": "rightPanelOpen && !terminalFocus"
