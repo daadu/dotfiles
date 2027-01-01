@@ -40,4 +40,5 @@ hl.unbind("F9")
 o.bind("CTRL + ALT + SPACE", "Start dictation (push-to-talk)", "voxtype record start")
 o.bind("CTRL + ALT + SPACE", "Stop dictation (push-to-talk)", "voxtype record stop", { release = true })
 
---
+-- T3 Code (replaces ChatGPT)
+o.rebind("SUPER + SHIFT + A", "T3 Code", { launch = "gtk-launch t3code", focus = "^com\\.t3tools\\.T3Code$" })
