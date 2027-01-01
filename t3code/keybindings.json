@@ -1,0 +1,43 @@
+[
+  {
+    "key": "ctrl+`",
+    "command": "terminal.toggle"
+  },
+  {
+    "key": "alt+a",
+    "command": "sidebar.toggle"
+  },
+  {
+    "key": "alt+g",
+    "command": "diff.toggle",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "alt+b",
+    "command": "preview.toggle"
+  },
+  {
+    "key": "alt+f",
+    "command": "rightPanel.toggle"
+  },
+  {
+    "key": "alt+t",
+    "command": "rightPanel.new",
+    "when": "rightPanelOpen && !terminalFocus"
+  },
+  {
+    "key": "alt+arrowup",
+    "command": "thread.previousTurn",
+    "when": "!terminalFocus && !previewFocus && (!editableFocus || composerFocus)"
+  },
+  {
+    "key": "alt+arrowdown",
+    "command": "thread.nextTurn",
+    "when": "!terminalFocus && !previewFocus && (!editableFocus || composerFocus)"
+  },
+  {
+    "key": "alt+shift+arrowup",
+    "command": "thread.editQueuedMessage",
+    "when": "composerFocus"
+  }
+]
